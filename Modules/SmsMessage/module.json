@@ -1,0 +1,11 @@
+{
+    "name": "SmsMessage",
+    "alias": "smsmessage",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\SmsMessage\\Providers\\SmsMessageServiceProvider"
+    ],
+    "files": []
+}

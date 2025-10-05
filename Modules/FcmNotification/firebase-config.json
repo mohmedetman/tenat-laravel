@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "nabih-digital",
+  "private_key_id": "596cb1b5759d271465c36ae6a1cb944cc0fd35ea",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDdGtSZ+m3FanJA\nBHZCEt44p0VT+rrYdna6nIUiPLS+ff8k7RrGA2MvGCipOLoi1J33Y4mfKm0G0tBo\nMMxN0JgZ0mvVl/BXBE3NGFNS9X+LtF/jYaQ+Ed2s/WQ5BKNOOP8vLpzaLCjCXavz\nwEwokL5Decb0u35FL9pjlN9eYV/lz+2CoqHL09twxBWeiX+izYkCC9pLPLQpRLE+\n9kDmKb6lN/nDmEh2+zMiEFVAekMOYsAyy8rRBv4aHd41RHjc7hQrxRu4jLGOmEyx\nxJBlsn/XJ/OXx48fdLmGR1PDh4UHnSjnmPm8/HPLSEGdRwV+BMYBo/2oaltjXvM+\nQa8aMI+fAgMBAAECggEAZdU9pc1ZUVs9U466iKP4BU/E9nC8LYYiGMCN8L7U4AdX\nw8IQWrKks8QEtiuSTwht2MrXT59Sp5ngspwG/K/d3ca0M6PO5cTtsFBL0CGRpN5m\na2tFIfFIj6wExN4F+Lj3jtuBElrUSvCpiZI/gU9o0dr8bysLdQIdK1AdsHJYoJbQ\nOd7R7tLFLKahxkA3nJVdU72cZcF3590CNZB7u7Jk0QQ12KE3d23dtBeev8hgJM3b\niMeVWLgPs+ilZLt8Thy8v53kyY8kXkQ8dGai6RI8y+CMduA0fWn5kn0ECTyNkUNO\nLyizsdRuTIiescUCngWm/G4g76mmFdWpWFAkDjfCgQKBgQDw35nvKS0CvobmTstP\nHKA1DE11WT3/YsqJ4v0mS6JN+AqGHxAtEYxp4eQ3ZkuEoetAfT9kXv6Y1KJP/+Ok\nkKdKNtbHzWwxvTCHVFjZJd2SsOWIO0VMOszL4iTjGsy7pnm9lB3n5rqfg9tJmo5D\nejXWL9GCD6WFVgpJIoP6YzhMWQKBgQDq/WtAmT+cp0hkvH2Lz2nVnOcJHW/3757p\nQRTYAb7eohv0uJ+VHVSNY9EJgI86V7izSYEEZhzzYnOsffiIxEuU/xYNBPHV8Tjc\n+LRSW6y1hywpWQJERThkAKBzdK7sRexC7yOnbQUaFsk31nOmGkO7n/n+f8cpgzkf\nx0EpxVJctwKBgBjC058rO25JybJJLUsvpSRu5FOI3f+v1yQ/ikhyg/fB5MsOzGnl\noOqNhxlO0bqLrpRNi8O0pDVvvlO8+VjEaf4ODxww+MtQKHnw6MVByDo5Jw9PEHua\nm8zlrWcPLTapEWC0pjJdnJejRVqWocM7/+bJuZ7GHvzK8Hm+K5UEuBfZAoGALW7n\n0KqQiPoy3f8vituES9+1L6b4Ygh7Qf/qRsU3oRXYr90ORadRFLEq1lp71rzlIgzh\nG/eeO1RapwwIBHFnZ5xWKBg/payo4NhZDN9aqhJDcI8cCBUWDQet/gSeWWI/hsVz\nsEg8x0mGh/w3ifLkC5+nlxQfbqBHaCR/LdNP1EsCgYEA5wbulwbD6ZQD/VkcFZLe\nsk8U1tDTiP3TZj/0H8+0hG7eW0oJkRCVjJA8VRiTmLeOgfsGMRRIfCMC2ldj/Cji\nyYpxeKseWGKw38uMGXSBrkottTDkjcxlqrOmQlLu+H5HjLhlQJ4BoPaPQCgma+vz\nQT0laN0cb9tVrVLCiM5Ss1w=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@nabih-digital.iam.gserviceaccount.com",
+  "client_id": "117726811128411975729",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40nabih-digital.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

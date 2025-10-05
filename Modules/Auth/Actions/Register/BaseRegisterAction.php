@@ -1,0 +1,84 @@
+<?php
+
+namespace Modules\Auth\Actions\Register;
+
+use App\Exceptions\ValidationErrorsException;
+use App\Helpers\MediaHelper;
+use App\Models\User;
+use Closure;
+use Exception;
+use Illuminate\Support\Facades\DB;
+use Modules\Auth\Enums\AuthApprovalEnum;
+use Modules\Auth\Enums\AuthEnum;
+use Modules\Auth\Enums\UserTypeEnum;
+use Modules\Auth\Services\UserService;
+use Modules\Auth\Strategies\Verifiable;
+
+class BaseRegisterAction
+{
+    /**
+     * @throws ValidationErrorsException
+     */
+    public function handle(array $data, Verifiable $verifiable, ?Closure $closure = null, bool $byAdmin = false)
+    {
+        $errors = [];
+
+        try {
+            return DB::transaction(function () use ($data, $closure, &$errors, $verifiable, $byAdmin) {
+
+                if (isset($data['phone'])) {
+                    UserService::columnExists($data['phone']);
+                }
+
+                if (isset($data['email'])) {
+                    UserService::columnExists($data['email'], columnName: 'email', errorKey: 'email');
+                }
+
+                $user = User::create($data + [
+                    'status' => false,
+                    'approval' => $data['type'] == UserTypeEnum::PARENT,
+                    ...$this->mergeByAdminFields($byAdmin),
+                ]);
+
+                if (isset($data['avatar'])) {
+                    MediaHelper::uploadMedia($user, $data['avatar'] ?? null, AuthEnum::AVATAR_COLLECTION_NAME);
+                }
+
+                if (isset($data['image'])) {
+                    MediaHelper::uploadMedia($user, $data['image'] ?? null, AuthEnum::AVATAR_IDENTITY_CARD);
+                }
+
+                if ($closure) {
+                    $closure($user, $errors, $data);
+                }
+
+                if (! $byAdmin) {
+                    $verifiable->sendCode($user);
+                }
+
+                return $user;
+            });
+        } catch (ValidationErrorsException $e) {
+            throw $e;
+        } catch (Exception $e) {
+            $message = $e->getMessage();
+
+            if (str_contains(strtolower($message), strtolower("[HTTP 400] Unable to create record: Invalid 'To' Phone Number"))) {
+                $message = translate_word('invalid_phone_number');
+            }
+
+            $errors['operation_failed'] = $message;
+
+            throw new ValidationErrorsException($errors);
+        }
+    }
+
+    private function mergeByAdminFields(bool $byAdmin = false): array
+    {
+        return $byAdmin ? [
+            AuthEnum::VERIFIED_AT => now(),
+            'status' => true,
+            'approval' => AuthApprovalEnum::ACCEPTED,
+        ] : [];
+    }
+}

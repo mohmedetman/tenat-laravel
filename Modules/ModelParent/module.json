@@ -1,0 +1,11 @@
+{
+    "name": "ModelParent",
+    "alias": "modelparent",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\ModelParent\\Providers\\ModelParentServiceProvider"
+    ],
+    "files": []
+}
